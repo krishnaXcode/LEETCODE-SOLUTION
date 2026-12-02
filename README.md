@@ -134,6 +134,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/0033-search-in-rotated-sorted-array) |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -195,6 +196,7 @@
 | [0043-multiply-strings](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/0043-multiply-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/2409-count-days-spent-together) |
@@ -246,6 +248,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -311,6 +314,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -324,4 +328,20 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishnaXcode/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
